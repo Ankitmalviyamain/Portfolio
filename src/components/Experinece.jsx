@@ -9,7 +9,7 @@ const Experinece = () => {
         transition={{ duration: 1 }}
         className="my-20 text-center text-4xl"
       >
-        Work Experinece
+        Work Experience
       </motion.h2>
       <div>
         {EXPERIENCES.map((experience, index) => (
