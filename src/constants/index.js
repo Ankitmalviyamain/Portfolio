@@ -10,7 +10,7 @@ import wabsyImage from '../assets/projects/wabsyImage.jpg'
 import veneklasenImage from '../assets/projects/veneklasenImage.jpg'
 import pegasusImage from '../assets/projects/pegasusImage.jpeg'
 
-export const HERO_CONTENT = `I am a passionate full stack developer specializing in building robust, scalable, and AI-powered web applications. With 3 years of hands-on experience, I excel in modern front-end development using React.js and TypeScript, and back-end engineering with Node.js, Express, and ASP.NET Core (Web API & MVC). I have deep expertise in PostgreSQL for data management, and I’m proficient in building AI-driven solutions to solve complex business problems. My cloud infrastructure skills include AWS services like S3, EC2, and RDS, and I’m well-versed in creating innovative, production-ready solutions that drive business growth and deliver exceptional user experiences.`;
+export const HERO_CONTENT = `I am a passionate full stack developer specializing in building robust, scalable,web applications. With 3 years of hands-on experience, I excel in modern front-end development using React.js and TypeScript, and back-end engineering with Node.js, Express, and ASP.NET Core (Web API & MVC). I have deep expertise in MongoDB,PostgreSQL for data management.I focus on clean API architecture, secure authentication, and responsive user interfaces that solve real business operations challenges, and I’m well-versed in creating innovative, production-ready solutions that drive business growth and deliver exceptional user experiences.`;
 export const EXPERIENCES = [
   {
     year: "January 2023 - Present",
