@@ -25,7 +25,7 @@ export const EXPERIENCES = [
 • Developed modular web components using React, Node.js, and Express, ensuring high code quality and reusability.
 • Collaborated in Agile sprints for the development of enterprise modules using Java and C#.
 • Contributed to daily Scrum cycles, ensuring clean code standards and high-quality deployments for client-facing features.`,
-    technologies: ["React.js", "Node.js","MongoDB", "ASP.NET Core", "Web API", "MVC", "PostgreSQL", "AWS", "RDS", "OutSystems", "TypeScript", "Agile"],
+    technologies: ["React.js", "Node.js","MongoDB", "ASP.NET Core", "Web API", "MVC", "PostgreSQL", "AWS", "RDS", "Wordpress", "TypeScript", "Agile"],
   },
   {
     year: "August 2021 - December 2022",
@@ -64,14 +64,7 @@ export const PROJECTS = [
       "Successfully led the end-to-end development of this complete corporate website for an international client. Focused on building a scalable architecture using ASP.NET Core and React to deliver a premium user experience. Managed the entire project lifecycle, from database schema design in PostgreSQL to final deployment on AWS infrastructure.",
     technologies: ["ASP.NET Core", "React", "Web API", "PostgreSQL", "AWS RDS", "Responsive Design", "Client Management"],
   },
-  {
-    title: "AI-Powered DeFi Trading Agent - Chimpx",
-    image: chimpxImage,
-    hostLink: "#",
-    description:
-      "Developed intelligent trading agents for decentralized exchanges enabling natural language interaction for position management and market analysis. Integrated real-time blockchain data feeds and implemented automated trading strategies based on user-defined parameters. Built secure wallet connection system supporting multiple Web3 wallets with transaction signing capabilities.",
-    technologies: ["React.js", "TypeScript", "Node.js", "Web3", "Blockchain", "LangChain", "LangGraph", "DeFi", "Smart Contracts"],
-  },
+  
   {
     title: "Pegasus Pharma International - Ireland Client Project",
     image: pegasusImage,
