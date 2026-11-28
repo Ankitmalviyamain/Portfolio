@@ -19,19 +19,13 @@ export const EXPERIENCES = [
     description: `Architected a comprehensive All-in-One ERP ecosystem (Wabsy) using Node.js and React, integrating Inventory, LMS, and TMS modules.
 • Developed and maintained scalable backend systems for multiple client sites using .NET Core MVC and PostgreSQL on AWS.
 • Engineered automated Marketing and Customer Engagement workflows, significantly reducing manual operational tasks.
-• Optimized database queries and API logic, achieving a 30% improvement in page load speeds and 15% reduction in latency.
-• Leveraged OutSystems for rapid internal tool development, cutting standard development cycles by 25%.`,
-    technologies: ["React.js", "Node.js", "ASP.NET Core", "Web API", "MVC", "PostgreSQL", "AWS", "RDS", "OutSystems", "TypeScript", "Agile"],
-  },
-  {
-    year: "June 2022 - December 2023",
-    role: "Associate Software Engineer Trainee",
-    company: "Hexaware Technologies",
-    description: `Completed intensive full-stack residency in the HTTP domain, mastering enterprise-level application architecture.
+• Optimized database queries, indexing, and Redux Toolkit state management, reducing manual data handling by 35% and improving page load responsiveness.
+• Collaborated in Agile Scrum sprints using Git, GitHub Actions CI/CD basics, and Jest unit testing to maintain clean, production-ready deployments.
+• Leveraged Wordpress for rapid internal tool development, cutting standard development cycles by 25%.
 • Developed modular web components using React, Node.js, and Express, ensuring high code quality and reusability.
 • Collaborated in Agile sprints for the development of enterprise modules using Java and C#.
 • Contributed to daily Scrum cycles, ensuring clean code standards and high-quality deployments for client-facing features.`,
-    technologies: ["Node.js", "Express", "React.js", "Java", "C#", "SQL", "JavaScript", "Git", "Agile"],
+    technologies: ["React.js", "Node.js","MongoDB", "ASP.NET Core", "Web API", "MVC", "PostgreSQL", "AWS", "RDS", "OutSystems", "TypeScript", "Agile"],
   },
   {
     year: "August 2021 - December 2022",
@@ -49,7 +43,7 @@ export const EDUCATION = [
     role: "Bachelor of Technology, Computer Science (74.8%)",
     company: "Truba College of Science and Technology, Bhopal",
     description: `Gained a comprehensive foundation in computer science principles, specializing in software engineering and web technologies. Focused on data structures, algorithms, and object-oriented programming. Led academic projects involving full-stack development and system design, successfully implementing scalable solutions using modern frameworks.`,
-    technologies: ["C#", "Java", "C++", "Data Structures", "Algorithms", "DBMS", "Software Engineering"],
+    technologies: ["C#", "JavaScript", "C++", "Data Structures", "Algorithms", "DBMS", "Software Engineering"],
   },
 
 ];
@@ -86,22 +80,7 @@ export const PROJECTS = [
       "Developed the complete web presence for Pegasus Pharma, a prominent pharmaceutical client based in Ireland. Built a secure and professional platform tailored to international industry standards. Implemented a robust backend using Node.js and .NET, ensuring high data integrity and a seamless interface for global stakeholders.",
     technologies: [ "CSS3", "Security Standards", "International Client Delivery"],
   },
-  {
-    title: "Cryptocurrency Arbitrage Trading Bot",
-    image: arbitrageBotImage,
-    hostLink: "#",
-    description:
-      "Engineered high-frequency trading bot executing cross-platform arbitrage between centralized exchanges and banking systems. Implemented real-time price monitoring, automated order execution, and risk management protocols. Achieved $1,000+ USDT in profitable trades through optimized trading algorithms and latency reduction.",
-    technologies: ["Node.js", "TypeScript", "Express", "PostgreSQL", "WebSockets", "REST APIs"],
-  },
-  {
-    title: "AI Journaling Mobile Application",
-    image: journalingAppImage,
-    hostLink: "#",
-    description:
-      "Built a cross-platform mobile application featuring AI-powered life coaching and personalized insights. Integrated sentiment analysis and pattern recognition to provide actionable feedback on daily journal entries. Implemented secure user authentication, encrypted data storage, and cloud synchronization features.",
-    technologies: ["React Native", "TypeScript", "Node.js", "Express", "PostgreSQL", "AI", "Machine Learning", "LangChain"],
-  },
+  
   {
     title: "Slide Gen",
     image: slideGenImage, 
